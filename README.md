@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz W121 — 190 & 190 D](previewimage.png)
 
+## History
+
+Mercedes-Benz introduced the **190** in 1956 for buyers who wanted more performance in the compact four-cylinder Ponton body. The 1.9-litre overhead-camshaft engine belonged to the same family as the unit in the 190 SL sports car. In saloon form it delivered 75 PS, a substantial increase over the 52 PS available in the contemporary 180.
+
+The 190 D followed in 1958. Its new OM 621 diesel also used an overhead camshaft and produced 50 PS. The engine would have a long career, going on to power Fintail saloons and even the first generation of Düsseldorf minibuses.
+
+The 1959 revision brought the 190 b and 190 Db, along with changes to the grille, bumpers and interior. Petrol output rose to 80 PS. The estates, pickups and ambulances in this collection explore how the compact Ponton body lent itself to work well beyond family transport.
+
 ## Installation
 
 1. [Download 900000121.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W121/raw/refs/heads/main/production/900000121.zip).
