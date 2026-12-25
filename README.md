@@ -14,8 +14,8 @@ The 1959 revision brought the 190 b and 190 Db, along with changes to the grille
 
 ## Installation
 
-1. [Download 900000121.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W121/raw/refs/heads/main/production/900000121.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900000121.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-W121/raw/refs/heads/main/production/900000121.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900000121/workshopconfig.ini`.
 
 ## Vehicles
